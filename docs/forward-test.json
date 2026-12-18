@@ -1,16 +1,16 @@
 {
-  "quotesRecorded": 17003,
-  "quotesGraded": 15666,
+  "quotesRecorded": 17324,
+  "quotesGraded": 15807,
   "markets": {
     "line:h2h": {
-      "quotes": 612,
-      "decided": 612,
-      "simA": 0.532,
-      "marketA": 0.546,
-      "actualA": 0.557,
+      "quotes": 614,
+      "decided": 614,
+      "simA": 0.531,
+      "marketA": 0.545,
+      "actualA": 0.555,
       "logLoss": {
-        "sim": 0.5444,
-        "market": 0.5295
+        "sim": 0.5432,
+        "market": 0.5283
       },
       "valueBets": {
         "bets": 409,
@@ -21,14 +21,14 @@
       }
     },
     "line:h2h_h1": {
-      "quotes": 202,
-      "decided": 194,
-      "simA": 0.528,
-      "marketA": 0.533,
-      "actualA": 0.608,
+      "quotes": 204,
+      "decided": 196,
+      "simA": 0.525,
+      "marketA": 0.53,
+      "actualA": 0.602,
       "logLoss": {
-        "sim": 0.5984,
-        "market": 0.5719
+        "sim": 0.5951,
+        "market": 0.5687
       },
       "valueBets": {
         "bets": 107,
@@ -39,13 +39,13 @@
       }
     },
     "line:spreads": {
-      "quotes": 644,
-      "decided": 634,
+      "quotes": 646,
+      "decided": 636,
       "simA": 0.483,
       "marketA": 0.499,
-      "actualA": 0.495,
+      "actualA": 0.497,
       "logLoss": {
-        "sim": 0.7399,
+        "sim": 0.7397,
         "market": 0.6929
       },
       "valueBets": {
@@ -57,14 +57,14 @@
       }
     },
     "line:spreads_h1": {
-      "quotes": 202,
-      "decided": 202,
+      "quotes": 204,
+      "decided": 204,
       "simA": 0.494,
-      "marketA": 0.501,
-      "actualA": 0.619,
+      "marketA": 0.5,
+      "actualA": 0.613,
       "logLoss": {
-        "sim": 0.7051,
-        "market": 0.6887
+        "sim": 0.7046,
+        "market": 0.6882
       },
       "valueBets": {
         "bets": 104,
@@ -75,254 +75,254 @@
       }
     },
     "line:team_totals_away": {
-      "quotes": 202,
-      "decided": 202,
+      "quotes": 204,
+      "decided": 204,
       "simA": 0.493,
       "marketA": 0.501,
-      "actualA": 0.465,
+      "actualA": 0.466,
       "logLoss": {
-        "sim": 0.7373,
-        "market": 0.6956
+        "sim": 0.7363,
+        "market": 0.6952
       },
       "valueBets": {
-        "bets": 130,
-        "record": "64-66-0",
-        "units": -8.16,
+        "bets": 132,
+        "record": "65-67-0",
+        "units": -8.34,
         "roi": -0.063,
         "avgClv": null
       }
     },
     "line:team_totals_home": {
-      "quotes": 202,
-      "decided": 202,
+      "quotes": 204,
+      "decided": 204,
       "simA": 0.488,
       "marketA": 0.504,
-      "actualA": 0.594,
+      "actualA": 0.598,
       "logLoss": {
-        "sim": 0.7134,
-        "market": 0.6941
+        "sim": 0.714,
+        "market": 0.6937
       },
       "valueBets": {
-        "bets": 122,
-        "record": "56-66-0",
-        "units": -15.61,
-        "roi": -0.128,
+        "bets": 124,
+        "record": "56-68-0",
+        "units": -17.61,
+        "roi": -0.142,
         "avgClv": null
       }
     },
     "line:totals": {
-      "quotes": 644,
-      "decided": 636,
+      "quotes": 646,
+      "decided": 638,
       "simA": 0.463,
       "marketA": 0.499,
-      "actualA": 0.514,
+      "actualA": 0.516,
       "logLoss": {
-        "sim": 0.6617,
-        "market": 0.6932
+        "sim": 0.6624,
+        "market": 0.6931
       },
       "valueBets": {
-        "bets": 474,
-        "record": "289-177-8",
-        "units": 87.48,
-        "roi": 0.185,
+        "bets": 476,
+        "record": "289-179-8",
+        "units": 85.48,
+        "roi": 0.18,
         "avgClv": -0.023
       }
     },
     "line:totals_h1": {
-      "quotes": 202,
-      "decided": 202,
-      "simA": 0.5,
+      "quotes": 204,
+      "decided": 204,
+      "simA": 0.499,
       "marketA": 0.498,
-      "actualA": 0.51,
+      "actualA": 0.515,
       "logLoss": {
-        "sim": 0.6819,
+        "sim": 0.6826,
         "market": 0.695
       },
       "valueBets": {
-        "bets": 119,
-        "record": "73-46-0",
-        "units": 20.88,
-        "roi": 0.175,
+        "bets": 120,
+        "record": "73-47-0",
+        "units": 19.88,
+        "roi": 0.166,
         "avgClv": null
       }
     },
     "prop:player_anytime_td": {
-      "quotes": 4674,
-      "decided": 4674,
+      "quotes": 4722,
+      "decided": 4722,
       "simA": 0.167,
       "marketA": 0.192,
-      "actualA": 0.177,
+      "actualA": 0.178,
       "logLoss": {
-        "sim": 0.4295,
-        "market": 0.397
+        "sim": 0.4316,
+        "market": 0.3986
       },
       "valueBets": {
-        "bets": 1219,
-        "record": "227-992-0",
+        "bets": 1229,
+        "record": "228-1001-0",
         "units": 80.17,
-        "roi": 0.066,
+        "roi": 0.065,
         "avgClv": null
       }
     },
     "prop:player_pass_attempts": {
-      "quotes": 202,
-      "decided": 202,
-      "simA": 0.545,
+      "quotes": 204,
+      "decided": 204,
+      "simA": 0.544,
       "marketA": 0.501,
-      "actualA": 0.475,
+      "actualA": 0.48,
       "logLoss": {
-        "sim": 0.7538,
-        "market": 0.6924
+        "sim": 0.7556,
+        "market": 0.6927
       },
       "valueBets": {
-        "bets": 159,
-        "record": "85-74-0",
-        "units": 1.48,
+        "bets": 161,
+        "record": "86-75-0",
+        "units": 1.38,
         "roi": 0.009,
         "avgClv": null
       }
     },
     "prop:player_pass_completions": {
-      "quotes": 202,
-      "decided": 202,
+      "quotes": 204,
+      "decided": 204,
       "simA": 0.522,
       "marketA": 0.501,
-      "actualA": 0.46,
+      "actualA": 0.466,
       "logLoss": {
-        "sim": 0.7893,
-        "market": 0.6913
+        "sim": 0.7887,
+        "market": 0.6914
       },
       "valueBets": {
-        "bets": 162,
-        "record": "76-86-0",
-        "units": -18.96,
-        "roi": -0.117,
+        "bets": 164,
+        "record": "77-87-0",
+        "units": -19.07,
+        "roi": -0.116,
         "avgClv": null
       }
     },
     "prop:player_pass_interceptions": {
-      "quotes": 205,
-      "decided": 205,
-      "simA": 0.478,
+      "quotes": 207,
+      "decided": 207,
+      "simA": 0.479,
       "marketA": 0.498,
       "actualA": 0.546,
       "logLoss": {
-        "sim": 0.7087,
-        "market": 0.6773
+        "sim": 0.713,
+        "market": 0.6792
       },
       "valueBets": {
-        "bets": 153,
-        "record": "83-70-0",
-        "units": 2.95,
-        "roi": 0.019,
+        "bets": 154,
+        "record": "83-71-0",
+        "units": 1.95,
+        "roi": 0.013,
         "avgClv": null
       }
     },
     "prop:player_pass_tds": {
-      "quotes": 404,
-      "decided": 404,
-      "simA": 0.482,
-      "marketA": 0.489,
-      "actualA": 0.46,
+      "quotes": 408,
+      "decided": 408,
+      "simA": 0.48,
+      "marketA": 0.488,
+      "actualA": 0.466,
       "logLoss": {
-        "sim": 0.7078,
-        "market": 0.6803
+        "sim": 0.712,
+        "market": 0.6828
       },
       "valueBets": {
-        "bets": 226,
-        "record": "116-110-0",
-        "units": -10.25,
-        "roi": -0.045,
+        "bets": 228,
+        "record": "116-112-0",
+        "units": -12.25,
+        "roi": -0.054,
         "avgClv": null
       }
     },
     "prop:player_pass_yds": {
-      "quotes": 404,
-      "decided": 404,
-      "simA": 0.511,
+      "quotes": 408,
+      "decided": 408,
+      "simA": 0.509,
       "marketA": 0.5,
-      "actualA": 0.559,
+      "actualA": 0.564,
       "logLoss": {
-        "sim": 0.7456,
+        "sim": 0.7478,
         "market": 0.693
       },
       "valueBets": {
-        "bets": 298,
-        "record": "143-155-0",
-        "units": -27.97,
-        "roi": -0.094,
+        "bets": 300,
+        "record": "143-157-0",
+        "units": -29.97,
+        "roi": -0.1,
         "avgClv": null
       }
     },
     "prop:player_reception_yds": {
-      "quotes": 2564,
-      "decided": 2564,
-      "simA": 0.475,
+      "quotes": 2586,
+      "decided": 2586,
+      "simA": 0.474,
       "marketA": 0.499,
-      "actualA": 0.499,
+      "actualA": 0.5,
       "logLoss": {
-        "sim": 0.7444,
+        "sim": 0.7448,
         "market": 0.6929
       },
       "valueBets": {
-        "bets": 1768,
-        "record": "923-845-0",
-        "units": -24.05,
-        "roi": -0.014,
+        "bets": 1786,
+        "record": "929-857-0",
+        "units": -30.68,
+        "roi": -0.017,
         "avgClv": null
       }
     },
     "prop:player_receptions": {
-      "quotes": 2555,
-      "decided": 2555,
+      "quotes": 2577,
+      "decided": 2577,
       "simA": 0.452,
       "marketA": 0.488,
-      "actualA": 0.465,
+      "actualA": 0.466,
       "logLoss": {
-        "sim": 0.7324,
-        "market": 0.6773
+        "sim": 0.7329,
+        "market": 0.6769
       },
       "valueBets": {
-        "bets": 1856,
-        "record": "945-911-0",
-        "units": -104.72,
-        "roi": -0.056,
+        "bets": 1871,
+        "record": "947-924-0",
+        "units": -116.41,
+        "roi": -0.062,
         "avgClv": null
       }
     },
     "prop:player_rush_attempts": {
-      "quotes": 359,
-      "decided": 359,
+      "quotes": 364,
+      "decided": 364,
       "simA": 0.428,
       "marketA": 0.495,
-      "actualA": 0.421,
+      "actualA": 0.42,
       "logLoss": {
-        "sim": 0.8285,
-        "market": 0.6896
+        "sim": 0.827,
+        "market": 0.689
       },
       "valueBets": {
-        "bets": 295,
-        "record": "154-141-0",
-        "units": -6.33,
-        "roi": -0.021,
+        "bets": 298,
+        "record": "155-143-0",
+        "units": -7.53,
+        "roi": -0.025,
         "avgClv": null
       }
     },
     "prop:player_rush_yds": {
-      "quotes": 1187,
-      "decided": 1187,
+      "quotes": 1201,
+      "decided": 1201,
       "simA": 0.491,
       "marketA": 0.499,
-      "actualA": 0.477,
+      "actualA": 0.473,
       "logLoss": {
-        "sim": 0.7949,
+        "sim": 0.7924,
         "market": 0.6931
       },
       "valueBets": {
-        "bets": 965,
-        "record": "467-498-0",
-        "units": -80.31,
-        "roi": -0.083,
+        "bets": 976,
+        "record": "475-501-0",
+        "units": -76.16,
+        "roi": -0.078,
         "avgClv": null
       }
     }
